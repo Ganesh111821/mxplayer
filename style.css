@@ -1,0 +1,38 @@
+h1{
+    text-align: center;
+}
+
+#logo{
+    height: 300px;
+    width: 350px;
+}
+
+
+video{
+    height: 200px;
+    width: 175px;
+    border-radius: 20px;
+}
+
+.btn{
+    height: 100px;
+    width: 250px;
+    font-size: 30px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 30px;
+    background-color:greenyellow;
+    color: antiquewhite;
+}
+
+.btn:hover{
+    cursor: pointer;
+    color: white;
+    background-color:crimson;
+}
+.btn:visited{
+    color:olive;
+}
+
+#body{
+    background-image: url(./videoframe_6913.png);
+}
